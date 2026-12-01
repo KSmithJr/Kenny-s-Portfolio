@@ -100,7 +100,6 @@
     .twin-badge { font-size: 0.7rem; color: var(--dim); background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 0.18rem 0.55rem; }
     .twin-hint { font-size: 0.75rem; color: var(--dim); font-style: italic; white-space: nowrap; padding-top: 0.25rem; }
     .gradio-wrap { border-top: 1px solid var(--border); background: var(--card); padding: 0; }
-    .twin-start { min-height: 220px; display: flex; align-items: center; justify-content: center; }
 
     /* SECTION HEADERS */
     .section-header { margin-bottom: 3rem; }
@@ -249,7 +248,7 @@
         <div class="terminal-line"><span class="terminal-text" id="typed-text"></span><span class="cursor"></span></div>
         <p class="hero-bio">I build agentic workflows, intelligence platforms, and data pipelines that close the gap between raw data and real decisions — across supply chain, financial services, and SaaS. 9+ years building end-to-end, from ETL to LLM.</p>
         <div class="hero-ctas">
-          <a href="#twin" class="btn-primary" onclick="loadTwin()">
+          <a href="#twin" class="btn-primary">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
             Talk to My AI Twin
           </a>
@@ -325,9 +324,12 @@
       </div>
 
       <div class="gradio-wrap">
-        <div class="twin-start" id="twin-frame">
-          <button type="button" class="btn-primary" onclick="loadTwin()">Start chat</button>
-        </div>
+        <iframe
+          src="https://ddawbs82ue92t.cloudfront.net/"
+          title="Kenny Smith AI Digital Twin"
+          style="width:100%;height:600px;border:none;display:block;"
+          loading="lazy"
+        ></iframe>
       </div>
 
       <div style="padding: 1.25rem 2.5rem 2rem;">
@@ -705,18 +707,6 @@
 </footer>
 
 <script>
-  // DIGITAL TWIN
-  function loadTwin() {
-    const box = document.getElementById('twin-frame');
-    if (box.querySelector('iframe')) return;
-    const f = document.createElement('iframe');
-    f.src = 'https://ddawbs82ue92t.cloudfront.net/';
-    f.title = 'Kenny Smith AI Digital Twin';
-    f.style.cssText = 'width:100%;height:600px;border:none;display:block;';
-    box.className = '';
-    box.replaceChildren(f);
-  }
-
   // PROGRESS BAR
   const bar = document.getElementById('progress-bar');
   window.addEventListener('scroll', () => {
