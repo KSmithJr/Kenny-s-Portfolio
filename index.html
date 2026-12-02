@@ -176,6 +176,7 @@
     .timeline-stats { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0; }
     .timeline-stat-badge { font-size: 0.68rem; font-weight: 600; font-family: 'Space Grotesk', sans-serif; color: var(--accent-2); background: rgba(91,79,232,0.1); border: 1px solid rgba(91,79,232,0.25); border-radius: 4px; padding: 0.2rem 0.55rem; }
     .timeline-date { font-size: 0.68rem; color: var(--dim); }
+    .timeline-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.55; margin: 0.35rem 0; }
     .timeline-subrole { font-size: 0.78rem; font-weight: 600; color: var(--text); margin: 0.75rem 0 0.15rem; line-height: 1.4; }
     .timeline-subdate { font-size: 0.66rem; color: var(--dim); margin-bottom: 0.25rem; }
     .timeline-bullets { list-style: disc; margin: 0.4rem 0 0.4rem 1.1rem; padding: 0; }
@@ -563,52 +564,39 @@
     </div>
     <div class="stack-grid fade-up">
       <div class="stack-group">
-        <p class="stack-group-label">Forward Deployed Engineering</p>
+        <p class="stack-group-label">Top Skills</p>
         <div class="stack-items">
-          <span class="stack-item">Client discovery &amp; use-case scoping</span>
-          <span class="stack-item">Rapid prototyping to production deployment</span>
-          <span class="stack-item">Data architecture &amp; ontology design</span>
-          <span class="stack-item">Data quality, governance &amp; security</span>
-          <span class="stack-item">Executive &amp; cross-functional communication</span>
-        </div>
-      </div>
-      <div class="stack-group">
-        <p class="stack-group-label">AI / Agentic</p>
-        <div class="stack-items">
-          <span class="stack-item">Claude · Claude Managed Agents</span>
-          <span class="stack-item">Multi-agent systems &amp; LLM agents</span>
-          <span class="stack-item">Palantir AIP</span>
-          <span class="stack-item">Google ADK · Gemini API · Antigravity</span>
-          <span class="stack-item">Snowflake Cortex AI &amp; Snowflake Intelligence</span>
-          <span class="stack-item">LangChain · VectorDB · Hugging Face · Gradio</span>
-        </div>
-      </div>
-      <div class="stack-group">
-        <p class="stack-group-label">Data &amp; Cloud Platforms</p>
-        <div class="stack-items">
-          <span class="stack-item">Palantir Foundry</span>
-          <span class="stack-item">Databricks · Snowflake</span>
-          <span class="stack-item">AWS · Google Cloud Platform</span>
-          <span class="stack-item">Alteryx — 100+ workflows</span>
-          <span class="stack-item">Tableau</span>
+          <span class="stack-item">Forward Deployed Engineering (FDE)</span>
+          <span class="stack-item">Amazon Web Services (AWS)</span>
+          <span class="stack-item">Antigravity</span>
         </div>
       </div>
       <div class="stack-group">
         <p class="stack-group-label">Languages</p>
         <div class="stack-items">
-          <span class="stack-item">Python — Pandas, NumPy, Scikit-learn, TensorFlow, LangChain, Seaborn, Plotly</span>
-          <span class="stack-item">SQL — Snowflake, Databricks, Spark SQL, Impala, Oracle, PrestoSQL</span>
-          <span class="stack-item">R — ggplot2, caret, e1071</span>
+          <span class="stack-item">Python</span>
+          <span class="stack-item">SQL</span>
+          <span class="stack-item">R</span>
         </div>
       </div>
       <div class="stack-group">
-        <p class="stack-group-label">Fellowships &amp; Certs</p>
+        <p class="stack-group-label">Platforms</p>
+        <div class="stack-items">
+          <span class="stack-item">Palantir Foundry &amp; AIP</span>
+          <span class="stack-item">Databricks · Snowflake</span>
+          <span class="stack-item">AWS · Google Cloud Platform</span>
+          <span class="stack-item">Alteryx · Tableau</span>
+          <span class="stack-item">Claude Managed Agents</span>
+        </div>
+      </div>
+      <div class="stack-group">
+        <p class="stack-group-label">Certifications &amp; Programs</p>
         <div class="stack-items">
           <span class="stack-item">Claude Frontier Deployed Engineer Residency</span>
           <span class="stack-item">Palantir American Tech Fellow (Cohort 1)</span>
           <span class="stack-item">Databricks Certified Generative AI Engineer Associate</span>
           <span class="stack-item">Build Data Lakes and Data Warehouses on Google Cloud</span>
-          <span class="stack-item">Google 5-Day AI Agents Intensive</span>
+          <span class="stack-item">5-Day AI Agents Intensive with Google</span>
           <span class="stack-item">Correlation One Data Science Fellow</span>
         </div>
       </div>
@@ -631,9 +619,7 @@
             <div>
               <p class="timeline-company">Claude Residency</p>
               <p class="timeline-role">Frontier Deployed Resident · Anthropic Claude Frontier Academy</p>
-              <ul class="timeline-bullets">
-                <li>Selected for Anthropic's Frontier Deployed Engineer Residency, a cohort-based program where engineers lead a real Claude deployment at their own organization with support from Anthropic engineers.</li>
-              </ul>
+              <p class="timeline-desc">Selected for Anthropic's Frontier Deployed Engineer Residency, leading a real Claude deployment with cohort mentorship and support from Anthropic engineers.</p>
               <p class="timeline-date">Nov 2026 – Mar 2027</p>
             </div>
           </div>
@@ -642,9 +628,7 @@
             <div>
               <p class="timeline-company">Deloitte</p>
               <p class="timeline-role">Forward Deployed Engineer, AI &amp; Data</p>
-              <ul class="timeline-bullets">
-                <li>Forward deployed on client AI and data work across Palantir Foundry/AIP, Databricks, Snowflake, Claude, Google Cloud and AWS.</li>
-              </ul>
+              <p class="timeline-desc">Forward deployed on client AI and data work across Palantir, Databricks, Snowflake, Claude, Google Cloud and AWS.</p>
               <p class="timeline-date">Sep 2026 – Present · Atlanta, GA</p>
             </div>
           </div>
@@ -653,11 +637,7 @@
             <div>
               <p class="timeline-company">Interos.ai</p>
               <p class="timeline-role">Applied AI / GTM Insights &amp; Analytics Manager</p>
-              <ul class="timeline-bullets">
-                <li>Embedded AI within Fortune 500 and public sector supply chains to predict and prevent disruption, using the world's largest knowledge graph mapping over 250 million businesses and 11 billion buyer-supplier relationships.</li>
-                <li>Led insights strategy and generation for go-to-market teams, driven by a multi-agent system that conducted market research and discovery and analyzed and surfaced supply chain risk insights by kicking off stored procedures via the Snowflake Python Connector, then built branded PowerPoints and presentations.</li>
-                <li>Hosted the solution on Claude Managed Agents, reducing time spent per report from a week to 5 minutes.</li>
-              </ul>
+              <p class="timeline-desc">Embedded AI in Fortune 500 and public sector supply chains using a knowledge graph of 250M+ businesses and 11B buyer-supplier relationships. Led a multi-agent insights system on Claude Managed Agents that cut report time from a week to 5 minutes.</p>
               <p class="timeline-date">Jun 2025 – Sep 2026 · Atlanta, GA</p>
             </div>
           </div>
@@ -673,32 +653,9 @@
             <div class="timeline-dot"></div>
             <div>
               <p class="timeline-company">Bank of America</p>
+              <p class="timeline-role">Assistant Vice President, Enterprise Credit Analytics &amp; Transformation Strategy · Assistant Vice President, Procurement Analytics · Global Procurement / Third Party Risk Analyst</p>
+              <p class="timeline-desc">Technical architect and delivery lead for enterprise credit data products and data quality supporting a $600B+ wholesale credit portfolio (10,000+ anomalies remediated, 50+ sources unified; U.S. Patent 12517914). Earlier, led procurement analytics and third-party risk across $1B+ in annual vendor spend, including a $5M+ savings finding.</p>
               <p class="timeline-date">May 2019 – Jul 2025 · Charlotte, NC</p>
-              <p class="timeline-subrole">Assistant Vice President, Enterprise Credit Analytics &amp; Transformation Strategy</p>
-              <p class="timeline-subdate">Sep 2022 – Jul 2025</p>
-              <ul class="timeline-bullets">
-                <li>Technical architect and delivery lead for enterprise data products, automated pipelines and Data Quality strategy supporting the $600B+ wholesale credit portfolio.</li>
-                <li>Designed SQL-based data quality frameworks governing critical data elements, remediating 10,000+ data anomalies across Credit, Finance and Data Management.</li>
-                <li>Architected analytics pipelines unifying 50+ data sources into governed, self-service assets via SQL, Alteryx and batch processing.</li>
-                <li>Engineered API-driven automation connecting Tableau Server, Alteryx and enterprise databases through REST APIs, stored procedures and workflow orchestration.</li>
-                <li>Developed an ML-driven system for automated data-quality rule discovery and anomaly detection (combinatorial SQL generation, Isolation Forest, LOF), earning U.S. Patent 12517914.</li>
-              </ul>
-              <p class="timeline-subrole">Assistant Vice President, Procurement Analytics</p>
-              <p class="timeline-subdate">Jun 2021 – Sep 2022</p>
-              <ul class="timeline-bullets">
-                <li>Owned risk intelligence and analytics for a multi-billion-dollar Global Procurement portfolio of 1,000+ vendors.</li>
-                <li>Founded and led the first cross-functional Data Science Council in Global Procurement, deploying Python and Alteryx automation.</li>
-                <li>Engineered a real-time third-party risk monitoring system with dynamic dashboards and alerts across regulatory, cybersecurity and ethical sourcing threats.</li>
-                <li>Reengineered internal audit workflows with Alteryx, strengthening third-party compliance and accelerating regulatory reporting.</li>
-              </ul>
-              <p class="timeline-subrole">Global Procurement / Third Party Risk Analyst</p>
-              <p class="timeline-subdate">May 2019 – Jun 2021</p>
-              <ul class="timeline-bullets">
-                <li>Governed $1B+ in annual vendor spend with senior leadership, owning third-party risk evaluation and procurement analytics.</li>
-                <li>Uncovered a $5M+ annual savings opportunity through analysis of consultant resource mix and vendor allocation.</li>
-                <li>Assessed vendors' financial health, cybersecurity posture and business continuity against the Third Party Program standards.</li>
-                <li>Spend analytics helped the team exceed its 2020 expense reduction target by 40%, over $20M in savings.</li>
-              </ul>
             </div>
           </div>
           <div class="timeline-item">
