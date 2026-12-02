@@ -6,7 +6,7 @@ Forward Deployed Engineer in Atlanta, working in AI and data.
 
 ## Background
 - Forward Deployed Engineer, Deloitte (Palantir, Databricks, Snowflake, Claude, Google Cloud, AWS)
-- Claude Frontier Deployed Resident (Nov 2026 – Mar 2027)
+- Claude Frontier Deployed Resident, Anthropic Claude Frontier Academy (Nov 2026 – Mar 2027)
 - Previously Interos.ai, Palantir American Tech Fellowship (Cohort 1) and Bank of America
 - Co-inventor, [U.S. Patent 12517914](https://patents.google.com/patent/US12517914)
 - M.S. Data Science, Georgia Tech (expected Dec 2028)
