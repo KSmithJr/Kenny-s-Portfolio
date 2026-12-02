@@ -10,6 +10,7 @@ Forward Deployed Engineer in Atlanta, working in AI and data.
 - Previously Interos.ai, Palantir American Tech Fellowship (Cohort 1) and Bank of America
 - Co-inventor, [U.S. Patent 12517914](https://patents.google.com/patent/US12517914)
 - M.S. Data Science, Georgia Tech (expected Dec 2028)
+- Palantir Associate AI Engineer; Google Certified Partner Specialist, Gemini Enterprise Agent Development
 - Databricks Certified Generative AI Engineer Associate
 - Build Data Lakes and Data Warehouses on Google Cloud; Google 5-Day AI Agents Intensive
 
