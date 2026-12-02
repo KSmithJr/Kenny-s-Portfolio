@@ -5,11 +5,13 @@ Forward Deployed Engineer in Atlanta, working in AI and data.
 **[View my portfolio and chat with my AI Digital Twin](https://ksmithjr.github.io/Kenny-s-Portfolio/)**
 
 ## Background
-- Forward Deployed Engineer, Deloitte
-- Previously Interos.ai and Bank of America
+- Forward Deployed Engineer, Deloitte (Palantir, Databricks, Snowflake, Claude, Google Cloud, AWS)
+- Claude Residency
+- Previously Interos.ai, Palantir American Tech Fellowship (Cohort 1) and Bank of America
 - Co-inventor, [U.S. Patent 12517914](https://patents.google.com/patent/US12517914)
 - M.S. Data Science, Georgia Tech (expected Dec 2028)
 - Databricks Certified Generative AI Engineer Associate
+- Build Data Lakes and Data Warehouses on Google Cloud; Google 5-Day AI Agents Intensive
 
 ## Core skills
 Palantir Foundry & AIP, Python, SQL, R, Snowflake, Databricks, AWS, Google Cloud Platform, Alteryx, Tableau
@@ -21,7 +23,7 @@ Palantir Foundry & AIP, Python, SQL, R, Snowflake, Databricks, AWS, Google Cloud
 **Automated Credit Risk Engine Using Palantir Foundry & AIP.**
 ![image](Palantir.png) 
 
-Summary: Selected as one of the thirty fellows admitted into the inaugural Palantir American Tech Fellowship where we gained hands-on skills as Forward Deployed Engineers, learning and implementing solutions with Foundry & AIP. As part of my capstone project, I leveraged my background in banking to create a credit risk monitoring engine with built in AI features to fully automate client review and monitoring while providing augmented intelligence to Credit Risk Managers and Analysts with AI Agents that help with decision making. 
+Summary: Part of the inaugural class (Cohort 1) of the Palantir American Tech Fellowship where we gained hands-on skills as Forward Deployed Engineers, learning and implementing solutions with Foundry & AIP. As part of my capstone project, I leveraged my background in banking to create a credit risk monitoring engine with built in AI features to fully automate client review and monitoring while providing augmented intelligence to Credit Risk Managers and Analysts with AI Agents that help with decision making. 
 
 [Link to demo:](https://drive.google.com/file/d/1YakA_eXqDuQUKgS7Lax24i_V5-KO3G3S/view?usp=sharing)
 

@@ -176,6 +176,10 @@
     .timeline-stats { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0; }
     .timeline-stat-badge { font-size: 0.68rem; font-weight: 600; font-family: 'Space Grotesk', sans-serif; color: var(--accent-2); background: rgba(91,79,232,0.1); border: 1px solid rgba(91,79,232,0.25); border-radius: 4px; padding: 0.2rem 0.55rem; }
     .timeline-date { font-size: 0.68rem; color: var(--dim); }
+    .timeline-subrole { font-size: 0.78rem; font-weight: 600; color: var(--text); margin: 0.75rem 0 0.15rem; line-height: 1.4; }
+    .timeline-subdate { font-size: 0.66rem; color: var(--dim); margin-bottom: 0.25rem; }
+    .timeline-bullets { list-style: disc; margin: 0.4rem 0 0.4rem 1.1rem; padding: 0; }
+    .timeline-bullets li { font-size: 0.78rem; color: var(--muted); line-height: 1.55; margin-bottom: 0.3rem; }
     .edu-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.1rem 1.25rem; margin-bottom: 0.875rem; }
     .edu-card:last-child { margin-bottom: 0; }
     .edu-school { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.2rem; }
@@ -259,7 +263,7 @@
           <div class="stat-item"><div class="stat-number">9+</div><div class="stat-label">Years building analytics &amp; AI systems</div></div>
           <div class="stat-item"><div class="stat-number">$600B+</div><div class="stat-label">Credit portfolio data modeled for regulatory reporting</div></div>
           <div class="stat-item"><div class="stat-number">$1B+</div><div class="stat-label">Vendor spend analyzed for procurement optimization</div></div>
-          <div class="stat-item"><div class="stat-number">11B+</div><div class="stat-label">Knowledge graph analyzed for customer &amp; GTM insights</div></div>
+          <div class="stat-item"><div class="stat-number">11B</div><div class="stat-label">Buyer-supplier relationships across 250M+ businesses, applied to GTM insights</div></div>
         </div>
       </div>
       <div class="hero-photo-wrap fade-up">
@@ -383,7 +387,7 @@
       <div class="project-card fade-up">
         <p class="project-outcome">Multi-Agent Systems · Claude Managed Agents · Interos.ai</p>
         <h3>Agentic GTM Insights &amp; Reporting</h3>
-        <p>Led insights strategy for a multi-agent system that conducted market research and discovery, surfaced supply chain risk insights by running stored procedures through the Snowflake Python Connector, and built branded presentations. Report time fell from a week to 5 minutes.</p>
+        <p>Embedded AI in Fortune 500 and public sector supply chains using the world's largest knowledge graph: over 250 million businesses and 11 billion buyer-supplier relationships. Led insights strategy for a multi-agent system that conducted market research and discovery, surfaced supply chain risk insights by running stored procedures through the Snowflake Python Connector, and built branded presentations. Hosted on Claude Managed Agents, it cut report time from a week to 5 minutes.</p>
         <div class="project-tags">
           <span class="tag">Claude Managed Agents</span><span class="tag">Multi-Agent Systems</span><span class="tag">Snowflake</span><span class="tag">Python</span>
         </div>
@@ -393,7 +397,7 @@
       <div class="project-card fade-up">
         <p class="project-outcome">Agentic AI · Palantir Foundry · FDE Fellowship</p>
         <h3>Automated Credit Risk Engine with AI-Augmented Decision Making</h3>
-        <p>Selected as one of 30 fellows in the inaugural Palantir American Tech Fellowship — a Forward Deployed Engineering track. Built a full credit risk monitoring engine in Foundry: ingestion pipelines, PySpark transforms, Contour dashboards, and embedded AIP Agents that automate client review cycles and deliver augmented intelligence to Credit Risk Managers.</p>
+        <p>Part of the inaugural class (Cohort 1) of the Palantir American Tech Fellowship, a Forward Deployed Engineering track. Built a full credit risk monitoring engine in Foundry: ingestion pipelines, PySpark transforms, Contour dashboards, and embedded AIP Agents that automate client review cycles and deliver augmented intelligence to Credit Risk Managers.</p>
         <div class="project-tags">
           <span class="tag">Palantir Foundry</span><span class="tag">AIP</span><span class="tag">PySpark</span><span class="tag">Ontology Design</span><span class="tag">AI Agents</span><span class="tag">Credit Risk</span>
         </div>
@@ -588,7 +592,8 @@
       <div class="stack-group">
         <p class="stack-group-label">Fellowships &amp; Certs</p>
         <div class="stack-items">
-          <span class="stack-item">Palantir American Tech Fellow (inaugural cohort)</span>
+          <span class="stack-item">Claude Residency</span>
+          <span class="stack-item">Palantir American Tech Fellow (Cohort 1)</span>
           <span class="stack-item">Databricks Certified Generative AI Engineer Associate</span>
           <span class="stack-item">Build Data Lakes and Data Warehouses on Google Cloud</span>
           <span class="stack-item">Google 5-Day AI Agent Intensive</span>
@@ -613,7 +618,10 @@
             <div class="timeline-dot"></div>
             <div>
               <p class="timeline-company">Deloitte</p>
-              <p class="timeline-role">Forward Deployed Engineer — Palantir-based platform work</p>
+              <p class="timeline-role">Forward Deployed Engineer, AI &amp; Data</p>
+              <ul class="timeline-bullets">
+                <li>Forward deployed on client AI and data work across Palantir Foundry/AIP, Databricks, Snowflake, Claude, Google Cloud and AWS.</li>
+              </ul>
               <p class="timeline-date">Sep 2026 – Present · Atlanta, GA</p>
             </div>
           </div>
@@ -621,24 +629,57 @@
             <div class="timeline-dot"></div>
             <div>
               <p class="timeline-company">Interos.ai</p>
-              <p class="timeline-role">Applied AI / GTM Insights &amp; Analytics Manager — Led insights strategy and generation for go-to-market teams, driven by a multi-agent system for market research and supply chain risk insights</p>
-              <div class="timeline-stats">
-                <span class="timeline-stat-badge">11B+ edge knowledge graph analyzed for customer insights &amp; GTM strategy</span>
-                <span class="timeline-stat-badge">250M+ entities surfaced for supply chain intelligence</span>
-              </div>
-              <p class="timeline-date">Jun 2025 – Sep 2026</p>
+              <p class="timeline-role">Applied AI / GTM Insights &amp; Analytics Manager</p>
+              <ul class="timeline-bullets">
+                <li>Embedded AI within Fortune 500 and public sector supply chains to predict and prevent disruption, using the world's largest knowledge graph mapping over 250 million businesses and 11 billion buyer-supplier relationships.</li>
+                <li>Led insights strategy and generation for go-to-market teams, driven by a multi-agent system that conducted market research and discovery and analyzed and surfaced supply chain risk insights by kicking off stored procedures via the Snowflake Python Connector, then built branded PowerPoints and presentations.</li>
+                <li>Hosted the solution on Claude Managed Agents, reducing time spent per report from a week to 5 minutes.</li>
+              </ul>
+              <p class="timeline-date">Jun 2025 – Sep 2026 · Atlanta, GA</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div>
+              <p class="timeline-company">Palantir Technologies</p>
+              <p class="timeline-role">American Tech Fellow (Cohort 1)</p>
+              <ul class="timeline-bullets">
+                <li>Part of the inaugural class, building Forward Deployed Engineering skills with Foundry and AIP.</li>
+                <li>Built a Credit Risk Engine and Monitoring Application that automated end-to-end risk profiling, alerting and remediation: a Foundry ontology unifying financial datasets, plus an AIP LLM-powered agent for dynamic risk scoring, anomaly detection and proactive action recommendations.</li>
+              </ul>
+              <p class="timeline-date">Jul 2025 – Aug 2025</p>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div>
               <p class="timeline-company">Bank of America</p>
-              <p class="timeline-role">AVP, Enterprise Credit Analytics &amp; Transformation Strategy; AVP, Procurement Analytics; Global Procurement / Third Party Risk Analyst</p>
-              <div class="timeline-stats">
-                <span class="timeline-stat-badge">$600B+ credit portfolio data modeled for regulatory reporting</span>
-                <span class="timeline-stat-badge">$1B+ vendor spend analyzed for procurement optimization</span>
-              </div>
-              <p class="timeline-date">May 2019 – Jul 2025</p>
+              <p class="timeline-date">May 2019 – Jul 2025 · Charlotte, NC</p>
+              <p class="timeline-subrole">Assistant Vice President, Enterprise Credit Analytics &amp; Transformation Strategy</p>
+              <p class="timeline-subdate">Sep 2022 – Jul 2025</p>
+              <ul class="timeline-bullets">
+                <li>Technical architect and delivery lead for enterprise data products, automated pipelines and Data Quality strategy supporting the $600B+ wholesale credit portfolio.</li>
+                <li>Designed SQL-based data quality frameworks governing critical data elements, remediating 10,000+ data anomalies across Credit, Finance and Data Management.</li>
+                <li>Architected analytics pipelines unifying 50+ data sources into governed, self-service assets via SQL, Alteryx and batch processing.</li>
+                <li>Engineered API-driven automation connecting Tableau Server, Alteryx and enterprise databases through REST APIs, stored procedures and workflow orchestration.</li>
+                <li>Developed an ML-driven system for automated data-quality rule discovery and anomaly detection (combinatorial SQL generation, Isolation Forest, LOF), earning U.S. Patent 12517914.</li>
+              </ul>
+              <p class="timeline-subrole">Assistant Vice President, Procurement Analytics</p>
+              <p class="timeline-subdate">Jun 2021 – Sep 2022</p>
+              <ul class="timeline-bullets">
+                <li>Owned risk intelligence and analytics for a multi-billion-dollar Global Procurement portfolio of 1,000+ vendors.</li>
+                <li>Founded and led the first cross-functional Data Science Council in Global Procurement, deploying Python and Alteryx automation.</li>
+                <li>Engineered a real-time third-party risk monitoring system with dynamic dashboards and alerts across regulatory, cybersecurity and ethical sourcing threats.</li>
+                <li>Reengineered internal audit workflows with Alteryx, strengthening third-party compliance and accelerating regulatory reporting.</li>
+              </ul>
+              <p class="timeline-subrole">Global Procurement / Third Party Risk Analyst</p>
+              <p class="timeline-subdate">May 2019 – Jun 2021</p>
+              <ul class="timeline-bullets">
+                <li>Governed $1B+ in annual vendor spend with senior leadership, owning third-party risk evaluation and procurement analytics.</li>
+                <li>Uncovered a $5M+ annual savings opportunity through analysis of consultant resource mix and vendor allocation.</li>
+                <li>Assessed vendors' financial health, cybersecurity posture and business continuity against the Third Party Program standards.</li>
+                <li>Spend analytics helped the team exceed its 2020 expense reduction target by 40%, over $20M in savings.</li>
+              </ul>
             </div>
           </div>
           <div class="timeline-item">
@@ -646,7 +687,11 @@
             <div>
               <p class="timeline-company">Stanley Black &amp; Decker</p>
               <p class="timeline-role">Process Improvement Analyst</p>
-              <p class="timeline-date">Dec 2018 – Jun 2019</p>
+              <ul class="timeline-bullets">
+                <li>Collected data and oversaw vendors to fully automate inbound receiving at the largest in-network distribution center in North America.</li>
+                <li>Proposed finger-scanning technology to automate order picking, saving $60,000 a year.</li>
+              </ul>
+              <p class="timeline-date">Dec 2018 – Jun 2019 · Charlotte, NC</p>
             </div>
           </div>
           <div class="timeline-item">
@@ -654,7 +699,11 @@
             <div>
               <p class="timeline-company">Lowe's</p>
               <p class="timeline-role">Supply Chain Strategy Intern</p>
-              <p class="timeline-date">May 2018 – Aug 2018</p>
+              <ul class="timeline-bullets">
+                <li>Led the national rollout of the Reverse Supply Chain Program across a 1,700+ store network, adding 250+ stores in under 90 days for $100K in incremental revenue.</li>
+                <li>Directed liquidation partnerships, including Ollie's Bargain Outlet, improving recovery rates by 18%, and launched a first-of-its-kind eBay channel for damaged appliances.</li>
+              </ul>
+              <p class="timeline-date">May 2018 – Aug 2018 · Mooresville, NC</p>
             </div>
           </div>
           <div class="timeline-item">
@@ -662,7 +711,11 @@
             <div>
               <p class="timeline-company">Collins Aerospace</p>
               <p class="timeline-role">Supply Chain Analyst Intern</p>
-              <p class="timeline-date">May 2017 – Aug 2017</p>
+              <ul class="timeline-bullets">
+                <li>Re-engineered Shipping &amp; Receiving with Lean methods including 5S, Value Stream Mapping and updated standard work.</li>
+                <li>Maintained SAP inventory accuracy and safety stock levels, and used time studies and root cause analysis to cut repeat errors.</li>
+              </ul>
+              <p class="timeline-date">May 2017 – Aug 2017 · Foley, AL</p>
             </div>
           </div>
         </div>
