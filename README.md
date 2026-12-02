@@ -7,7 +7,7 @@ Forward Deployed Engineer in Atlanta, working in AI and data.
 ## Background
 - Forward Deployed Engineer, Deloitte
 - Previously Interos.ai and Bank of America
-- Co-inventor, [U.S. Patent 12,517,914](https://patents.google.com/patent/US12517914)
+- Co-inventor, [U.S. Patent 12517914](https://patents.google.com/patent/US12517914)
 - M.S. Data Science, Georgia Tech (expected Dec 2028)
 - Databricks Certified Generative AI Engineer Associate
 
