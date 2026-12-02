@@ -160,6 +160,17 @@
     .stack-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; }
     .stack-group { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem; }
     .stack-group-label { font-size: 0.62rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--dim); margin-bottom: 0.75rem; }
+    .stack-layers { display: flex; flex-direction: column; gap: 0.6rem; }
+    .stack-layer { display: grid; grid-template-columns: 190px minmax(0,1fr); gap: 1.25rem; background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; padding: 1.1rem 1.25rem; align-items: start; }
+    .stack-layer-name { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 0.92rem; }
+    .stack-layer-note { font-size: 0.72rem; color: var(--dim); margin-top: 0.2rem; line-height: 1.4; }
+    .stack-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .stack-chip { font-size: 0.78rem; color: var(--muted); background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 4px; padding: 0.25rem 0.6rem; }
+    .stack-chip.hl { color: var(--text); border-color: rgba(91,79,232,0.4); }
+    .stack-sub { font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); margin: 0.6rem 0 0.35rem; width: 100%; }
+    .stack-sub:first-child { margin-top: 0; }
+    .stack-footer { display: grid; grid-template-columns: minmax(0,1fr); gap: 0.6rem; margin-top: 0.6rem; }
+    @media (max-width: 640px) { .stack-layer { grid-template-columns: minmax(0,1fr); gap: 0.75rem; } }
     .stack-items { display: flex; flex-direction: column; gap: 0.4rem; }
     .stack-item { font-size: 0.82rem; color: var(--muted); }
 
@@ -561,57 +572,32 @@
     <div class="section-header fade-up">
       <p class="section-eyebrow">Technical Stack</p>
       <h2>What I build with</h2>
-      <p style="color:var(--muted);font-size:0.9rem;margin-top:0.75rem;max-width:640px;">Forward deployed across Palantir, Databricks, Snowflake, Claude, Google Cloud and AWS.</p>
+      <p style="color:var(--muted);font-size:0.9rem;margin-top:0.75rem;max-width:640px;">I take AI from client problem to production, on any model and any platform: Palantir, Databricks, Snowflake, Claude, Google Cloud and AWS.</p>
     </div>
-    <div class="stack-grid fade-up">
-      <div class="stack-group">
-        <p class="stack-group-label">Agentic AI &amp; LLM Systems</p>
-        <div class="stack-items">
-          <span class="stack-item">Claude Agent SDK · Claude Managed Agents</span>
-          <span class="stack-item">Frontier models — Claude, Gemini, OpenAI</span>
-          <span class="stack-item">Open-weight &amp; local models — Ollama, vLLM</span>
-          <span class="stack-item">Multi-agent systems · LangChain · VectorDB</span>
-          <span class="stack-item">Palantir AIP · Google ADK · Snowflake Cortex AI</span>
-        </div>
+    <div class="stack-layers fade-up">
+      <div class="stack-layer">
+        <div><p class="stack-layer-name">Models</p><p class="stack-layer-note">Any model, hosted or self-hosted</p></div>
+        <div class="stack-chips"><p class="stack-sub">Frontier</p><span class="stack-chip hl">Claude</span><span class="stack-chip">Gemini</span><span class="stack-chip">OpenAI</span><p class="stack-sub">Open-weight &amp; local</p><span class="stack-chip">Ollama</span><span class="stack-chip">vLLM</span></div>
       </div>
-      <div class="stack-group">
-        <p class="stack-group-label">Data Platforms</p>
-        <div class="stack-items">
-          <span class="stack-item">Palantir Foundry</span>
-          <span class="stack-item">Databricks</span>
-          <span class="stack-item">Snowflake</span>
-          <span class="stack-item">Knowledge graphs &amp; ontology design</span>
-          <span class="stack-item">Alteryx · Tableau</span>
-        </div>
+      <div class="stack-layer">
+        <div><p class="stack-layer-name">Agents &amp; Orchestration</p><p class="stack-layer-note">Production agents on governed data</p></div>
+        <div class="stack-chips"><span class="stack-chip hl">Claude Agent SDK</span><span class="stack-chip hl">Claude Managed Agents</span><span class="stack-chip">Multi-agent systems</span><span class="stack-chip">MCP servers</span><span class="stack-chip hl">Palantir AIP</span><span class="stack-chip">Google ADK</span><span class="stack-chip">Snowflake Cortex AI</span><span class="stack-chip">LangChain</span><span class="stack-chip">VectorDB</span></div>
       </div>
-      <div class="stack-group">
-        <p class="stack-group-label">Cloud</p>
-        <div class="stack-items">
-          <span class="stack-item">AWS</span>
-          <span class="stack-item">Google Cloud Platform</span>
-          <span class="stack-item">Serverless architecture · Terraform</span>
-        </div>
+      <div class="stack-layer">
+        <div><p class="stack-layer-name">Data &amp; Ontology</p><p class="stack-layer-note">Governed, traceable, decision-ready</p></div>
+        <div class="stack-chips"><span class="stack-chip hl">Palantir Foundry</span><span class="stack-chip hl">Databricks</span><span class="stack-chip hl">Snowflake</span><span class="stack-chip">Ontology design</span><span class="stack-chip">Knowledge graphs</span><span class="stack-chip">Data quality &amp; governance</span><span class="stack-chip">Alteryx</span><span class="stack-chip">Tableau</span></div>
       </div>
-      <div class="stack-group">
-        <p class="stack-group-label">Languages</p>
-        <div class="stack-items">
-          <span class="stack-item">Python</span>
-          <span class="stack-item">SQL</span>
-          <span class="stack-item">R</span>
-        </div>
+      <div class="stack-layer">
+        <div><p class="stack-layer-name">Cloud &amp; Deployment</p><p class="stack-layer-note">Prototype to production</p></div>
+        <div class="stack-chips"><span class="stack-chip hl">AWS</span><span class="stack-chip hl">Google Cloud Platform</span><span class="stack-chip">Serverless</span><span class="stack-chip">Terraform</span><span class="stack-chip">CI/CD</span><span class="stack-chip">Guardrails &amp; input validation</span></div>
       </div>
-      <div class="stack-group">
-        <p class="stack-group-label">Certifications &amp; Programs</p>
-        <div class="stack-items">
-          <span class="stack-item">Claude Frontier Deployed Engineer Residency</span>
-          <span class="stack-item">Palantir Associate AI Engineer (Nov 2026)</span>
-          <span class="stack-item">Palantir American Tech Fellow (Cohort 1)</span>
-          <span class="stack-item">Google Certified Partner Specialist: Gemini Enterprise Agent Development (Nov 2026)</span>
-          <span class="stack-item">Databricks Certified Generative AI Engineer Associate</span>
-          <span class="stack-item">Build Data Lakes and Data Warehouses on Google Cloud</span>
-          <span class="stack-item">5-Day AI Agents Intensive with Google</span>
-          <span class="stack-item">Correlation One Data Science Fellow</span>
-        </div>
+      <div class="stack-layer">
+        <div><p class="stack-layer-name">Languages</p><p class="stack-layer-note"></p></div>
+        <div class="stack-chips"><span class="stack-chip">Python</span><span class="stack-chip">SQL</span><span class="stack-chip">R</span></div>
+      </div>
+      <div class="stack-layer">
+        <div><p class="stack-layer-name">Credentials</p><p class="stack-layer-note"></p></div>
+        <div class="stack-chips"><span class="stack-chip hl">Claude Frontier Deployed Engineer Residency</span><span class="stack-chip">Palantir Associate AI Engineer</span><span class="stack-chip">Palantir American Tech Fellow</span><span class="stack-chip">Google Gemini Enterprise Agent Development</span><span class="stack-chip">Databricks GenAI Engineer Associate</span><span class="stack-chip">Google Cloud Data Lakes &amp; Warehouses</span><span class="stack-chip">Google 5-Day AI Agents Intensive</span><span class="stack-chip">Correlation One DS4A Fellow</span></div>
       </div>
     </div>
   </div>
